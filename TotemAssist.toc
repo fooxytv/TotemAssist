@@ -1,0 +1,22 @@
+## Interface: 11507
+## Title: TotemAssist
+## Notes: Totem management + Shaman coaching for Classic Era / Anniversary (1.x)
+## Author: Simon
+## Version: 0.1.0
+## SavedVariables: TotemAssistDB
+## DefaultState: enabled
+## X-Category: Shaman
+
+# Load order matters: constants first, then core, then data layers.
+Core\Constants.lua
+Core\Init.lua
+Data\Totems.lua
+Data\Knowledge.lua
+Data\Presets.lua
+Data\Imbues.lua
+Modules\Known.lua
+Modules\TimerBars.lua
+Modules\Casting.lua
+Modules\Imbue.lua
+Modules\HeaderMenu.lua
+Modules\Onboarding.lua
